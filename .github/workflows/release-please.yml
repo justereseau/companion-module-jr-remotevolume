@@ -45,7 +45,7 @@ jobs:
       # maintainer, with Contents and Pull requests write access. Set, the release PR is opened
       # with it, so CI starts by itself on that PR, and GitHub merges the PR once the required
       # checks pass. Not set, it falls back to the built-in token and the PR is merged by hand.
-      - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+      - uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a # v5.0.2
         id: release
         with:
           token: ${{ secrets.RELEASE_PLEASE_TOKEN || github.token }}
