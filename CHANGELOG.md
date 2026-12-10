@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.9.3](https://github.com/justereseau/companion-module-jr-remotevolume/compare/v1.9.2...v1.9.3) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([1c5428f](https://github.com/justereseau/companion-module-jr-remotevolume/commit/1c5428ffaa178593f4d097f0cdac489437bcd3f2))
+* **deps:** update all non-major dependencies ([72ea2a3](https://github.com/justereseau/companion-module-jr-remotevolume/commit/72ea2a303d729b4cfec8587ec1db1b9e5fc7621f))
+
 ## [1.9.2](https://github.com/justereseau/companion-module-jr-remotevolume/compare/v1.9.1...v1.9.2) (2026-12-10)
 
 
