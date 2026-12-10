@@ -18,7 +18,7 @@ jobs:
     permissions:
       packages: read
 
-    uses: bitfocus/actions/.github/workflows/module-checks.yaml@ab3cc0686dd4c46ea9202e298858561e2dea1e3f # main
+    uses: bitfocus/actions/.github/workflows/module-checks.yaml@fa33163b9bbf3d3cb9119fea27e2afc95ecb8152 # main
     # with:
     #   upload-artifact: true # uncomment this to upload the built package as an artifact to this workflow that you can download and share with others
 
